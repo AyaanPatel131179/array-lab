@@ -1,7 +1,6 @@
 //arrays.cpp, Ayaan Patel, 2025, May 5 
 
 #include <iostream>
-
 #include <cmath>
 
 using namespace std;
@@ -10,10 +9,9 @@ using namespace std;
 //function for 4
 
 double getAverage(double arr[], int size){
-
-
     double sum = 0;
 
+    
     for (int i = 0; i < size; i++){
 
         sum += arr[i];
@@ -33,14 +31,14 @@ int main(){
 
     int arr[10] = {1, 2, 3, 4, 5, 6, 7, 8, 9, 10}; //array
 
-    cout << "forward\n";
+    cout << "forward\n";  //prints array forwar
 
     for (int i = 0; i < 10; i++){
 
         cout << arr[i] << " ";
     }
 
-    cout << "\nbackward\n";
+    cout << "\nbackward\n";  //prints arrsy backwords
 
     for (int i = 9; i >= 0; i--){
 
@@ -56,7 +54,7 @@ int main(){
         }
 
     }
-    cout << "\neven numbers " << evenCount << endl;
+    cout << "\neven numbers " << evenCount << endl; // it dispalys the lines of even numbers
 
 
     //pt 2.
@@ -72,7 +70,7 @@ int main(){
         cout << "\n enter day (Mon=1 Fri=5) ";
         cin >> day;
 
-        if (day >= 1 && day <= 5){
+        if (day >= 1 && day <= 5){ //input validation
             cout << "sales " << sales[day - 1] << endl;
         } else{
             cout << "invalid day" << endl;
@@ -92,7 +90,6 @@ int main(){
     for (int i = 0; i < 20; i++){
 
         cout << "\n enter age " << i+1 << ": ";
-
         cin >> ages[i];
     }
 
